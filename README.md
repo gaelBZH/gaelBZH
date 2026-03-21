@@ -11,8 +11,6 @@ My passions ? Video Games, *Star Wars*, *Lego*, *the Lord of the Rings* and of c
 I am currently studying in an Erasmus+ semester at *Cracow University of Technology* (**Poland**).
 <img src="https://upload.wikimedia.org/wikipedia/en/thumb/1/12/Flag_of_Poland.svg/330px-Flag_of_Poland.svg.png" width="20px"></img>
 
-<img src="https://avatars.githubusercontent.com/u/89847466?v=4" width="200px" style = "border-radius:50%"></img>
-
 ## Languages 🌍
 During my scolarship, I learned several languages, such as :
 
