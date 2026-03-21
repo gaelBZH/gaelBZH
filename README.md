@@ -47,7 +47,7 @@ And also some other tools !
 ## Contact Me 👤
 - __gael.kerninon@epita.fr__ <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Microsoft_Outlook_Icon_%282025%E2%80%93present%29.svg/960px-Microsoft_Outlook_Icon_%282025%E2%80%93present%29.svg.png" width="16px"></img>
 - [**LinkedIn**](https://www.linkedin.com/in/gaelkerninon/) <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/LinkedIn_logo_initials.png/500px-LinkedIn_logo_initials.png" width="14px"></img>
-- [**𝕏 (ex-Twitter)**](https://www.linkedin.com/in/gaelkerninon/) <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/X_logo_2023.svg/960px-X_logo_2023.svg.png" width="14px"></img>
+- [**𝕏 (ex-Twitter)**](https://twitter.com/gaelBZH29) <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/X_logo_2023.svg/960px-X_logo_2023.svg.png" width="14px"></img>
 
 ## See you Soon ! 👋
 ##### Python
